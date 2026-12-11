@@ -375,3 +375,18 @@ details[open] summary { margin-bottom: 4px; }
 
 /* Large headings: slightly tighter tracking, as on apple.com */
 .hero h1, .content h2, .landing h2, .band h2, .edition .year { letter-spacing: -0.015em; }
+
+/* ---------- organizers with photo and short biography ---------- */
+
+.people.bios { grid-template-columns: 1fr; gap: 12px; }
+/* Photo and contact details side by side on top; the biography below, across the full card. */
+.people.bios li { display: grid; grid-template-columns: 100px 1fr; column-gap: 18px; row-gap: 12px; align-items: center; padding: 16px 18px; }
+.people.bios li .bio { grid-column: 1 / -1; }
+.people .photo { display: block; width: 100px; height: 125px; border-radius: 8px; object-fit: cover; background: var(--soft); }
+.people .photo.initials { display: flex; align-items: center; justify-content: center; font-family: var(--display); font-size: 1.6rem; font-weight: 600; color: var(--muted); }
+.people .bio { margin: 0; font-size: 0.93rem; line-height: 1.55; }
+@media (max-width: 640px) {
+    .people.bios li { grid-template-columns: 72px 1fr; column-gap: 12px; row-gap: 10px; padding: 12px; }
+    .people .photo { width: 72px; height: 90px; }
+    .people .photo.initials { font-size: 1.2rem; }
+}
