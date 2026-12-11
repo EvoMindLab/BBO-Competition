@@ -281,6 +281,7 @@ figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; text-align
     .editions .edition { padding: 14px 14px 12px; border-radius: 10px; }
     .editions .edition .top { flex-direction: column; align-items: flex-start; gap: 4px; }
     .editions .edition .top .badge { font-size: 0.78rem; padding: 2px 9px; }
+    .editions .edition .top .badge .long { display: none; }
     .editions .edition .year { font-size: 1.12rem; line-height: 1.25; }
     .editions .edition .where { font-size: 0.85rem; line-height: 1.4; margin: 4px 0 10px; }
     .editions .edition dl { display: block; font-size: 0.84rem; line-height: 1.4; }
@@ -300,7 +301,7 @@ figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; text-align
 .edition.featured { border-color: var(--accent-strong); box-shadow: 0 0 0 1px var(--accent-strong) inset; }
 /* The status badge sits under the year, so a long label such as "Awaiting approval" never squeezes the year. */
 .edition .top { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
-.edition .top .badge { white-space: nowrap; }
+.edition .top .badge { display: inline-block; white-space: nowrap; }
 .edition .year { font-family: var(--display); font-size: 1.55rem; font-weight: 600; color: var(--navy); }
 .edition .where { color: var(--muted); margin: 2px 0 12px; }
 .edition dl { margin: 0 0 14px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 0.95rem; }
