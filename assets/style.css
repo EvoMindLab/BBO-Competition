@@ -1,4 +1,4 @@
-/* Shared style for all editions of the Competition on Continuous Single-Objective Black-Box Optimization */
+/* Shared style for all editions of the Competitions on Global Optimization Problems with PORTAL */
 
 :root {
     /* Apple web palette */
@@ -355,7 +355,7 @@ details[open] summary { margin-bottom: 4px; }
 .family { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; padding: 0; margin: 0; list-style: none; }
 .family li { margin: 0; --series-ink: #6e6e73; }
 .family li.dop { --series-ink: #0066cc; }
-.family li.bbo { --series-ink: #bf4800; }
+.family li.gop { --series-ink: #bf4800; }
 .family a, .family .here {
     display: flex; flex-direction: column; height: 100%;
     border-radius: 18px;
@@ -390,3 +390,6 @@ details[open] summary { margin-bottom: 4px; }
     .people .photo { width: 72px; height: 90px; }
     .people .photo.initials { font-size: 1.2rem; }
 }
+
+/* Part of a series title set off in the accent colour, e.g. "with PORTAL". */
+.hero h1 .accent { color: var(--accent-strong); }

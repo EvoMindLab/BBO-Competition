@@ -1,6 +1,7 @@
-# Competitions on Black-Box Optimization
+# Competitions on Global Optimization Problems with PORTAL
 
-Website of the competition series on continuous single-objective black-box optimization, served by GitHub Pages.
+Website of the competition series on global optimization problems with PORTAL (continuous single-objective black-box
+optimization), served by GitHub Pages at <https://evomindlab.github.io/GOP-Competition/>.
 
 - `index.html`: landing page listing the editions
 - `CEC2027/`: IEEE CEC 2027 Competition on Continuous Single-Objective Black-Box Optimization
